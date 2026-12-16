@@ -1,5 +1,5 @@
 :root {
-      font-family: Arial, sans-serif;
+      font-family:"Segoe UI", Arial, sans-serif;
       color: #1f2937;
       background: #f3f4f6;
     }
@@ -38,7 +38,6 @@
 
     .nav-links a {
       color: #4b5563;
-      font-family: "Segoe UI", Arial, sans-serif;
       font-size: 16px;
       font-weight: 500;
       text-decoration: none;
@@ -102,5 +101,66 @@
     .dropdown-menu a:hover,
     .dropdown-menu a:focus-visible {
       background: #f3f4f6;
-      text-decoration:underline;
+      text-decoration:none;
+    }
+    .hero{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 24px;
+      gap: 50px;
+      margin-top: 50px;
+      
+    }
+    .hero-line{
+      font-size: 60px;
+      font-weight: 700;
+      line-height: 0.8;
+      letter-spacing: -0.02em;
+      color: #111827;
+      margin: 0 0 24px 0;
+    }
+    .hero-subline{
+      font-size: 60px;
+      font-weight: 700;
+      line-height: 0.8;
+      letter-spacing: -0.02em;
+      color: #153E8A; 
+      margin: 0 0 24px 0;
+    }
+    .hero-subtext{
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: #4B5563; 
+      margin: 0 0 24px 0;
+    }
+    .hero-button1{
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: 500;
+      color: #ffffff;
+      background-color: #2563eb;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .hero-button1:hover{
+      background-color: #154f8a;
+    }
+    .hero-button2{
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: 500;
+      color: #154f8a;
+      background-color: #ffffff;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid #154f8a;
+      margin-left: 20px;
+    }
+    .hero-button2:hover{
+      background-color: #f3f4f6;
     }
