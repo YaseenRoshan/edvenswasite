@@ -66,6 +66,7 @@
       font-size: 16px;
       font-weight: 500;
       list-style: none;
+
     }
 
     .dropdown summary::after {
@@ -79,7 +80,7 @@
 
     .dropdown-menu {
       position: absolute;
-      top: calc(100% + 16px);
+      top:100% ;
       left: 0;
       z-index: 20;
       min-width: 180px;
@@ -91,6 +92,17 @@
       box-shadow: 0 4px 12px rgb(15 23 42 / 12%);
       list-style: none;
     }
+
+    /* Show dropdown when hovering over Products */
+.dropdown details:hover > .dropdown-menu {
+  display: block;
+}
+
+    /* Hide dropdown by default */
+    .dropdown details > .dropdown-menu {
+  display: none;
+}
+
 
     .dropdown-menu a {
       display: block;
