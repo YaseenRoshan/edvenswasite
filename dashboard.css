@@ -104,11 +104,25 @@
 }
 
 
-    .dropdown-menu a {
-      display: block;
-      padding: 10px 16px;
-      white-space: nowrap;
-    }
+  .dropdown-menu a {
+    display: flex;
+    align-items: center;
+    gap: 50px; 
+    padding: 10px 16px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+    .dropdown-menu a::after {
+      content: ">"; 
+      opacity: 0;
+      transform: translateX(-6px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+}
+  .dropdown-menu a:hover::after,
+  .dropdown-menu a:focus-visible::after {
+    opacity: 1;
+    transform: translateX(0);
+}
 
     .dropdown-menu a:hover,
     .dropdown-menu a:focus-visible {
